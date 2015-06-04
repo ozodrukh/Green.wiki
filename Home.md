@@ -64,4 +64,6 @@ The main purpose of library is made prototyping easier by changing some configur
 ```
 
 will generate next configuration widget
+
+
 ![Generated screenshot](https://raw.githubusercontent.com/ozodrukh/Green/master/arts/green-screen-example-app.jpg)
