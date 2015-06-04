@@ -30,7 +30,9 @@ Second is EditText, with `endpoint` key and hint inside. You can also provide de
 
 ####Types:
 
-- widget types, for now it supports only a few widgets:
+widget types, for now it supports only a few widgets:
+
+
 1. EditText
 2. CheckBox
 3. Spinner
